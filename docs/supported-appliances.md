@@ -14,6 +14,12 @@ the second one is the model it is sold as.
 | CST_570004_WW                | ARNU36GTNA4 / ARNU18GTQA4 ceiling cassette | 👍 mostly working                                                                                                   |
 | DUCT_626301_WW               | LVN361HV4 / LUU360HHV, Ducted AC           | 👍 basic climate control                                                                                            |
 
+## Air purifiers
+
+| ThinQ model   | Appliance                       | Support                                                                                                                    |
+| ------------- | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| AIR_910604_WW | AS309DWA, PuriCare Air Purifier | 🫤 power, mode, fan speeds, rotation, indicator light, sterilization and sleep timer; air quality and filter life reported |
+
 ## Fridges
 
 | ThinQ model     | Appliance                                                    | Support                                                                                     |
